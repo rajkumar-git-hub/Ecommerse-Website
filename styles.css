@@ -1,0 +1,20 @@
+#abc:hover, .nav-link:hover {
+  color: black !important;
+}
+
+
+.equal-image-height,
+.carousel-inner img {
+  height: 400px;
+  object-fit: cover;
+  object-position: top;
+  width: 100%;
+}
+
+
+
+[class*="col-"] {
+  padding-left: 0;
+  padding-right: 0;
+}
+ 
